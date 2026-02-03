@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>VRM Companion</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden; /* スクロールバーを非表示 */
+    }
+    canvas {
+      display: block;
+      /* ウィンドウの背景は透明なので、canvas以下のイベントを貫通させる */
+      pointer-events: none; 
+    }
+  </style>
+</head>
+<body>
+  <script src="./renderer.js"></script>
+</body>
+</html>
